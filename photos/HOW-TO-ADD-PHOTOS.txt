@@ -1,0 +1,29 @@
+HOW TO REPLACE PHOTOS ON THE YASHVI FASHION WEBSITE
+
+Every photo has a fixed file name. Put your photo in this "photos" folder with that exact name
+and it replaces the sample photo automatically. No coding needed.
+
+To see every file name with a preview, open:  https://YOUR-SITE/photo-guide.html
+
+Products (portrait photos, about 1200 x 1600):
+  photos/products/YF004/1.jpg   first photo (shown on product cards)
+  photos/products/YF004/2.jpg   second photo (shown when you hover a card)
+  photos/products/YF004/3.jpg ... up to 12.jpg   more gallery photos
+  The product code (YF004 etc.) is shown on photo-guide.html next to each product name.
+
+Homepage:
+  photos/home/slide-1.jpg to slide-4.jpg      big slider (wide photos, about 1920 x 1000)
+  photos/home/promo-1.jpg to promo-3.jpg      3 promo tiles
+  photos/home/store.jpg                       store section
+  photos/home/lookbook-1.jpg to lookbook-8.jpg
+  photos/home/category-tops.jpg, category-shirts.jpg, category-dresses.jpg, category-co-ord-sets.jpg,
+  category-jeans.jpg, category-trousers.jpg, category-skirts.jpg, category-jackets.jpg, category-jumpsuits.jpg
+
+About and Contact:
+  photos/about/banner.jpg, photos/about/photo-1.jpg to photo-6.jpg, photos/contact/banner.jpg
+
+Rules:
+  1. Name must be exact, small letters, ending in .jpg (not .jpeg or .png).
+  2. Keep each photo under 300 KB (use https://squoosh.app, MozJPEG, width 1200).
+  3. Upload to the same folder on GitHub (Add file > Upload files). Same name = replaced.
+  4. Wait 1 to 2 minutes and refresh the website.

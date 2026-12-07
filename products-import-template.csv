@@ -1,0 +1,3 @@
+product_handle,title,category,sku,size,colour,colour_hex,price_inr,mrp_inr,stock,image_url,fabric,fit,care,description
+pink-stripe-wrap-shirt,Pink Stripe Wrap Shirt,shirts,YF001-PINK-M,M,Pink,#e2557f,1299,,6,assets/images/products/pink-stripe-wrap-shirt.webp,Cotton blend,Relaxed,Machine wash cold,Bold candy stripes in a wrap style collar shirt
+pink-stripe-wrap-shirt,Pink Stripe Wrap Shirt,shirts,YF001-PINK-L,L,Pink,#e2557f,1299,,6,assets/images/products/pink-stripe-wrap-shirt.webp,Cotton blend,Relaxed,Machine wash cold,Bold candy stripes in a wrap style collar shirt

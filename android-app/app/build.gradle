@@ -1,0 +1,45 @@
+plugins {
+    id "com.android.application"
+}
+
+// Copies the website (index.html, other pages and assets/) from the repo root into the app.
+def webOut = file("$buildDir/generated/web")
+tasks.register("syncWebsite", Sync) {
+    from(rootProject.projectDir.parentFile) {
+        include "*.html", "assets/**", "photos/**"
+        into "www"
+    }
+    into webOut
+}
+
+android {
+    namespace "in.yashvifashion.app"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "in.yashvifashion.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Signed with the debug key so the APK installs directly. Use your own keystore before publishing on Play Store.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    sourceSets {
+        main.assets.srcDir(webOut)
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+tasks.named("preBuild") { dependsOn "syncWebsite" }
